@@ -1,1 +1,3 @@
-Welcome to the iOS-Develop wiki!
+[iOS开发环境中的缓存问题](https://github.com/ChenJing000/iOS-Develop/wiki/iOS开发中的缓存问题)
+
+[更换资源的情况下出现的模拟器崩溃问题](https://github.com/ChenJing000/iOS-Develop/wiki/更换资源的情况下出现的模拟器崩溃问题)
