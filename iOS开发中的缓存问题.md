@@ -45,3 +45,7 @@
 
 ###一个有价值的快捷键组合
 另外，可以在当前项目下同时按下 option+command+shift+K 即可清除DerivedData下的旧copy，这个非常安全。
+
+###更换资源造成模拟器崩溃的缓存清理方法
+
+参加另外一篇文章：[更换资源的情况下出现的模拟器崩溃问题](https://github.com/ChenJing000/iOS-Develop/wiki/更换资源的情况下出现的模拟器崩溃问题)
