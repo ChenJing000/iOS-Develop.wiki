@@ -3,3 +3,5 @@
 [更换资源的情况下出现的模拟器崩溃问题](https://github.com/ChenJing000/iOS-Develop/wiki/更换资源的情况下出现的模拟器崩溃问题)
 
 [第三方组件造成的模拟器崩溃问题](https://github.com/ChenJing000/iOS-Develop/wiki/第三方组件造成的模拟器崩溃问题)
+
+[Xcode8更新后的一些问题解决](https://github.com/ChenJing000/iOS-Develop/wiki/Xcode8更新后的一些问题解决)
