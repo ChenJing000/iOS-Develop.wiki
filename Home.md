@@ -5,3 +5,5 @@
 [第三方组件造成的模拟器崩溃问题](https://github.com/ChenJing000/iOS-Develop/wiki/第三方组件造成的模拟器崩溃问题)
 
 [Xcode8更新后的一些问题解决](https://github.com/ChenJing000/iOS-Develop/wiki/Xcode8更新后的一些问题解决)
+
+[iOS10升级后字体显示不全的问题](https://github.com/ChenJing000/iOS-Develop/wiki/iOS10升级后字体显示不全的问题)
