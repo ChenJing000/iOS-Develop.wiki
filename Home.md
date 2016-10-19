@@ -7,3 +7,5 @@
 [Xcode8更新后的一些问题解决](https://github.com/ChenJing000/iOS-Develop/wiki/Xcode8更新后的一些问题解决)
 
 [iOS10升级后字体显示不全的问题](https://github.com/ChenJing000/iOS-Develop/wiki/iOS10升级后字体显示不全的问题)
+
+[iOS崩溃分析](https://github.com/ChenJing000/iOS-Develop/wiki/iOS崩溃分析)
