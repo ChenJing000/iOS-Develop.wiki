@@ -11,3 +11,5 @@
 [iOS崩溃分析](https://github.com/ChenJing000/iOS-Develop/wiki/iOS崩溃分析)
 
 [HTTPS防止抓包以及中间人劫持](https://github.com/ChenJing000/iOS-Develop/wiki/HTTPS防止抓包以及中间人劫持)
+
+[打包提交App Store中的问题: Unsupported Architecture x86](https://github.com/ChenJing000/iOS-Develop/wiki/打包提交App-Store中的问题:-Unsupported-Architecture-x86)
