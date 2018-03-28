@@ -33,6 +33,6 @@ do
 done
 ```
 
-详情见StackFlow原文:
+详情见StackOverflow原文:
 
 [Submit to App Store issues: Unsupported Architecture x86](https://stackoverflow.com/questions/30547283/submit-to-app-store-issues-unsupported-architecture-x86)
